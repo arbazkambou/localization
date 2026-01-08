@@ -17,6 +17,7 @@ import { notFound } from "next/navigation";
 import Script from "next/script";
 import NextTopLoader from "nextjs-toploader";
 import { Suspense } from "react";
+import { CacheBuster } from "@/components/layout/CacheBuster";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -87,6 +88,7 @@ export default async function RootLayout({
             </AuthProvider>
           </SessionProvider>
         </NextIntlClientProvider>
+        <CacheBuster />
       </body>
       {/* </Suspense> */}
     </html>

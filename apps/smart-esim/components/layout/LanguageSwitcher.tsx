@@ -61,6 +61,8 @@ function LanguageSwitcher({ locale }: PropsType) {
       // always match for the current route, we can skip runtime checks.
       router.replace({ pathname, params }, { locale: value });
     });
+
+    window.location.reload();
   }
   return (
     <Select
