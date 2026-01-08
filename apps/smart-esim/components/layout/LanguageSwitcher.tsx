@@ -62,7 +62,7 @@ function LanguageSwitcher({ locale }: PropsType) {
       router.replace({ pathname, params }, { locale: value });
     });
 
-    window.location.reload();
+    window.location.href = pathname;
   }
   return (
     <Select
