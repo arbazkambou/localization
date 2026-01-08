@@ -1,0 +1,47 @@
+{
+  "name": "smart-esim",
+  "version": "0.0.1",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "lint:fix": "next lint --fix",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@workspace/core": "workspace:*",
+    "@workspace/ui": "workspace:*",
+    "lucide-react": "^0.475.0",
+    "next": "16.0.10",
+    "nextjs-toploader": "^3.9.17",
+    "next-auth": "^5.0.0-beta.30",
+    "next-intl": "^4.6.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.9",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "@workspace/eslint-config": "workspace:^",
+    "@workspace/typescript-config": "workspace:*",
+    "babel-plugin-react-compiler": "^1.0.0",
+    "typescript": "^5.9.2"
+  },
+  "next-unused": {
+    "root": ".",
+    "include": [
+      "."
+    ],
+    "entrypoints": [
+      "app"
+    ],
+    "exclude": [
+      "node_modules",
+      ".next"
+    ]
+  }
+}

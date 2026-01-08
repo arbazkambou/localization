@@ -1,0 +1,4 @@
+{
+  "tailwindCSS.experimental.configFile": "packages/ui/src/styles/smart-esim.css",
+  "typescript.tsdk": "node_modules\\typescript\\lib"
+}
